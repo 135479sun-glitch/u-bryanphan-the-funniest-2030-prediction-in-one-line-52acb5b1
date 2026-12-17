@@ -4,9 +4,10 @@
 [![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/135479sun-glitch/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/rank.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 [![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/135479sun-glitch/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/reward.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 
-One wholesome, believable 2030 prediction in a single line,
-for the make.fun bounty [The Funniest 2030 Prediction in One Line](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1):
-live subtitles and a tea-making robot arrive, grandma does not change.
+A single 2030 prediction, 143 of 160 characters, entered in
+[The Funniest 2030 Prediction in One Line](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1).
+Captions arrive, the tea robot arrives, grandma's opening
+verdict on your weight does not move an inch.
 
 ## Run it
 
@@ -14,18 +15,16 @@ live subtitles and a tea-making robot arrive, grandma does not change.
 python3 main.py
 ```
 
-This writes the entry text (UTF-8, no trailing newline, mode 0644)
-to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` if that variable is set,
-otherwise to `/output/entry.txt`, falling back to a local `output/`
-folder when `/output` is not writable. Standard library only, no
-network, deterministic output. `validate()` in `main.py` enforces
-the character gate and the required parts.
+Writes `entry.txt` (UTF-8, no trailing newline, mode 0644) to
+`$MAKEFUN_OUTPUT_DIR`, else `/output`, else a local `output/`.
+Stdlib only, offline, byte-identical every run. `gate_check()`
+refuses multi-line, over-cap, or beat-missing variants.
 
-## Craft notes
+## Why it should land
 
-- **Specific household:** 87 years old, 6 a.m. call, tea.
-- **Believable tech:** subtitles and a domestic robot, no sci-fi leap.
-- **Warm twist:** the future upgrades everything except grandma's opening line.
+- Age 87 and 6 a.m. make one household, not "the future".
+- Both gadgets are plausible near-term, nothing sci-fi.
+- The punchline is affectionate: nobody is the butt of it.
 
 ---
 
